@@ -1,0 +1,41 @@
+----SonarQube Setup----
+Step:1
+	Download sonarqube from:- https://www.sonarsource.com/products/sonarqube/downloads/
+------------------------------------------------------------
+Step:2
+	Extract the zip file into normal folder
+------------------------------------------------------------
+Step:3
+	Open the folder --> click bin --> select folder according to our Operating system --> double click on StartSonar.bat
+------------------------------------------------------------
+Step:4
+	http://localhost:9000/
+	Default Server 9000
+------------------------------------------------------------
+Step:5
+    add sonar-plugin
+	<!-- Source: https://mvnrepository.com/artifact/org.sonarsource.sonarqube/sonar-plugin-api -->
+	<dependency>
+	    <groupId>org.sonarsource.sonarqube</groupId>
+	    <artifactId>sonar-plugin-api</artifactId>
+	    <version>9.3.0.51899</version>
+	    <scope>compile</scope>
+	</dependency>
+------------------------------------------------------------
+Step:6
+	- run maven build	==> goal --> clean package
+------------------------------------------------------------
+Step:7
+	for project do maven build with below goal to do code review
+	- run maven build	==> goal --> mvn sonar:sonar
+------------------------------------------------------------
+token:-
+
+sonar:sonar -Dsonar.projectKey=Contact_Application -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_0af31962d73bc68372c095b9d978ea747cc3f886
+
+
+
+
+
+
+
